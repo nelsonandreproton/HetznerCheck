@@ -33,3 +33,4 @@ docker:
     - "a2a"              # stopped 2026-12-03 (standalone compose in ~/a2a) — remove when restarted
     - "jmj2027"          # disabled 2026-12-03, kept stopped on purpose — remove when re-enabled
     - "garminbot-mcp"    # disabled 2026-12-03, kept stopped on purpose — remove when re-enabled
+    - "cncsearch"        # disabled 2026-12-03, kept stopped on purpose — remove when re-enabled
